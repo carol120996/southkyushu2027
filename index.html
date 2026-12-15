@@ -108,19 +108,19 @@ section.view{display:none;padding:14px 0 40px}section.view.on{display:block}
   <div class="card">
    <span class="tag">去程・2/9（二）大年初四</span>
    <div class="flight">
-    <div class="ap"><b>TPE</b>桃園<br><span class="muted">08:25</span></div>
+    <div class="ap"><b>TPE</b>桃園 T2<br><span class="muted">08:25</span></div>
     <div class="mid">華航 CI118<svg viewBox="0 0 120 26" fill="none" stroke="var(--stroke)" stroke-width="2" stroke-linecap="round"><path d="M4 18 Q60 0 116 18" stroke-dasharray="3 6"/><path d="M56 7l8 3-8 3 2-3z" fill="var(--red)"/></svg>飛行約 2 小時</div>
-    <div class="ap"><b>KOJ</b>鹿兒島<br><span class="muted">11:20</span></div>
+    <div class="ap"><b>KOJ</b>鹿兒島 T1<br><span class="muted">11:20</span></div>
    </div>
   </div>
   <div class="card">
    <span class="tag" style="background:var(--sage)">回程・2/16（二）</span>
    <div class="flight">
-    <div class="ap"><b>KOJ</b>鹿兒島<br><span class="muted">12:25</span></div>
+    <div class="ap"><b>KOJ</b>鹿兒島 T1<br><span class="muted">12:25</span></div>
     <div class="mid">華航 CI119<svg viewBox="0 0 120 26" fill="none" stroke="var(--stroke)" stroke-width="2" stroke-linecap="round"><path d="M4 18 Q60 0 116 18" stroke-dasharray="3 6"/><path d="M56 7l8 3-8 3 2-3z" fill="var(--red)"/></svg>飛行約 2.5 小時</div>
-    <div class="ap"><b>TPE</b>桃園<br><span class="muted">13:55</span></div>
+    <div class="ap"><b>TPE</b>桃園 T2<br><span class="muted">13:55</span></div>
    </div>
-   <p class="muted" style="margin:10px 0 0">日本比台灣快 1 小時。航廈與託運行李額度以電子機票為準。租車：NIPPON 租車，預約號碼 146318445，取車 2/9 12:00、還車 2/16 11:00。</p>
+   <p class="muted" style="margin:10px 0 0">託運行李：去程、回程各 23 公斤。日本比台灣快 1 小時。</p>
   </div>
 
   <h2>天氣資訊</h2>
@@ -376,30 +376,30 @@ const D=[
 L('plane','華航 CI118・飛行約 2 小時（日本時間 11:20 抵達）'),
 {t:'11:20',e:'12:00',k:'trans',n:'鹿兒島機場 入境、領行李',d:'出關後走到國內線航廈出入口右側約 50 m 的「指定授權車輛取還車區」',st:'約 40 分',h:'—',i:'NIPPON 租車接駁車定時運行，最長約等 15 分鐘，車程約 5 分鐘。',q:'鹿児島空港'},
 L('bus','NIPPON 租車接駁車・約 5 分'),
-{t:'12:00',e:'12:40',k:'trans',n:'NIPPON 租車 鹿兒島機場營業所 取車',d:'預約 146318445・8 人座 ×2',st:'約 40 分',h:'TEL 050-1712-2365（自動語音，英文或日文）',i:'拍車身外觀、確認 ETC 卡、導航設中文。先看分到哪款車再收座椅：B 家第三排全收，A 家第三排收一邊。Mapcode 42 776 305*73。',q:'日本レンタカー 鹿児島空港営業所',pk:'日本レンタカー 鹿児島空港営業所'},
+{t:'12:00',e:'12:40',k:'trans',n:'NIPPON 租車 鹿兒島機場營業所 取車',d:'預約 146318445・8 人座 ×2',st:'約 40 分',h:'TEL 050-1712-2365（自動語音，英文或日文）',i:'拍車身外觀、確認 ETC 卡、導航設中文。',q:'日本レンタカー 鹿児島空港営業所',pk:'日本レンタカー 鹿児島空港営業所'},
 L('car','九州道往鹿兒島市區・約 45 分'),
 {t:'13:25',e:'14:25',k:'food',n:'吉野家 住吉店',d:'陳家家母指定，必吃吉野家的鰻魚飯',st:'約 1 小時',h:'連鎖店，鰻魚商品全年販售',i:'「鰻重一枚盛」¥1,251、「鰻重二枚盛」¥2,087（2026/7 價格）。少數分店可能沒賣，點餐時直接指菜單上的「鰻重」即可。',eat:['吉野家鰻重：大片鰻魚用加了鰻魚頭熬煮的濃醬烤四次，鋪在白飯上'],q:'吉野家 住吉店 鹿児島',pk:'吉野家 住吉店 鹿児島'},
 L('car','沿錦江灣南下，左手邊一路看得到櫻島・約 1 小時 15 分'),
-{t:'15:40',e:'',k:'stay',n:'指宿白水館 Check in',d:'一泊二食；方案含砂蒸溫泉體驗券＋薩摩傳承館參觀券',st:'過夜',h:'Check in 15:00–20:00、Check out 10:00',i:'面對錦江灣、松林環繞的老字號溫泉旅館，館內「元禄風呂」重現江戶時代的大浴場。晚餐前先去砂蒸（穿浴衣躺在地熱加溫的沙裡約 10–15 分鐘），再泡元禄風呂；薩摩傳承館可排晚餐後或隔天早上。',eat:['白水館會席晚餐：薩摩地雞、黑豬、鹿兒島燒酎'],buy:['飯店商店：薩摩炸物（さつま揚げ）、指宿產紅茶'],pic:['白水館前的松林與海岸線，傍晚和隔天清晨最好','往指宿路上的錦江灣與櫻島（乘客拍，司機專心）'],q:'指宿白水館',pk:'指宿白水館 駐車場'}
+{t:'15:40',e:'',k:'stay',n:'指宿白水館 Check in',d:'一泊二食；方案含砂蒸溫泉體驗券＋薩摩傳承館參觀券',st:'過夜',h:'Check in 15:00–20:00、Check out 10:00',i:'面對錦江灣、松林環繞的老字號溫泉旅館，館內「元禄風呂」重現江戶時代的大浴場。晚餐前先去砂蒸（穿浴衣躺在地熱加溫的沙裡約 10–15 分鐘），再泡元禄風呂；薩摩傳承館可排晚餐後或隔天早上。<br><br><b>館內設施「燒酒道場」</b>：16:30–19:00（最後入場 18:30）。餐廳供應的燒酒和小賣部販售的燒酒都可以免費試飲，包括幻之燒酒「森伊藏」等鹿兒島產燒酒。適合在等候元禄風呂時去，以地爐為中心的店內氣氛沉穩。',eat:['白水館會席晚餐：薩摩地雞、黑豬、鹿兒島燒酎'],buy:['飯店商店：薩摩炸物（さつま揚げ）、指宿產紅茶'],pic:['白水館前的松林與海岸線，傍晚和隔天清晨最好','往指宿路上的錦江灣與櫻島（乘客拍，司機專心）'],q:'指宿白水館'}
 ]},
 {dt:'2/10',w:'三',ill:'volcano',ttl:'仙巖園 → 城山 → 天文館',sum:'2 月中旬是仙巖園寒緋櫻的常年最佳觀賞期，穿和服配櫻島拍照、在桜華亭吃雞飯，傍晚俯瞰城山、晚上逛天文館。',hi:['仙巖園和服體驗','桜華亭雞飯御膳','城山展望台','天文館白熊'],star:4,hotel:'fav KAGOSHIMA CHUO',s:[
 {t:'07:00',e:'09:30',k:'stay',n:'白水館早餐、晨湯',d:'昨晚沒去的人可利用早上砂蒸或逛薩摩傳承館',st:'約 2.5 小時',h:'Check out 10:00',i:'早上出發前再泡一次湯，整理行李、上車。',q:'指宿白水館'},
 L('car','開往仙巖園・約 1 小時 15 分；停車場 ¥300／次'),
 {t:'10:45',e:'11:00',k:'spot',n:'仙巖園 入園',d:'島津家別邸庭園，把櫻島當假山、錦江灣當池塘',st:'15 分',h:'9:00–17:00；園區、尚古集成館、御殿套票大人 ¥1,600',i:'薩摩藩主島津家的別邸庭園，園內舊集成館反射爐跡是世界遺產。2 月中旬剛好是寒緋櫻的常年最佳觀賞期。',pic:['從庭園拍櫻島當「借景」的假山','紅色「錦門」','寒緋櫻'],eat:['兩棒餅（じゃんぼもち）：插兩支竹籤的烤麻糬'],q:'仙巌園',pk:'仙巌園 駐車場'},
 L('walk','園內步行'),
-{t:'11:00',e:'12:15',k:'act',n:'和服體驗（仙巖園 傳統文化體驗館）',d:'就在園內，約 60 分鐘含換裝',st:'約 1 小時 15 分',h:'需網路預約；門票另計',i:'小袖五つ衣 ¥4,500–7,000、直垂／大島紬 ¥6,000，專業攝影 +¥3,000。11 人請提早訂，並問能否分批同時換裝。先穿和服、再吃午餐，不怕弄髒。',pic:['穿和服以櫻島為背景'],q:'仙巌園 伝統文化体験館',pk:'仙巌園 駐車場'},
+{t:'11:00',e:'12:15',k:'act',n:'和服體驗（仙巖園 傳統文化體驗館）',d:'就在園內，約 60 分鐘含換裝',st:'約 1 小時 15 分',h:'不用預約，可直接過去；門票另計',i:'小袖五つ衣 ¥4,500–7,000、直垂／大島紬 ¥6,000，專業攝影 +¥3,000。11 人人數多，現場可能要分批換裝。先穿和服、再吃午餐，不怕弄髒。',pic:['穿和服以櫻島為背景'],q:'仙巌園 伝統文化体験館'},
 L('walk','園內步行'),
-{t:'12:30',e:'13:45',k:'food',n:'御膳所 桜華亭',d:'園內餐廳，幾乎每個座位都看得到櫻島',st:'約 1 小時 15 分',h:'11:00–16:00（最後點餐 15:30）；有 18 席包廂；訂位 099-247-1551',i:'提供薩摩鄉土料理。推薦「鶏飯御膳」¥2,200：奄美大島的待客料理，白飯鋪上雞絲、蛋絲再淋雞高湯；也有薩摩蒸し寿司御膳 ¥3,000。',eat:['雞飯御膳（けいはん）','薩摩蒸し寿司御膳'],q:'御膳所 桜華亭 仙巌園',pk:'仙巌園 駐車場'},
+{t:'12:30',e:'13:45',k:'food',n:'御膳所 桜華亭',d:'園內餐廳，幾乎每個座位都看得到櫻島',st:'約 1 小時 15 分',h:'11:00–16:00（最後點餐 15:30）；有 18 席包廂；訂位 099-247-1551',i:'提供薩摩鄉土料理。推薦「鶏飯御膳」¥2,200：奄美大島的待客料理，白飯鋪上雞絲、蛋絲再淋雞高湯；也有薩摩蒸し寿司御膳 ¥3,000。',eat:['雞飯御膳（けいはん）','薩摩蒸し寿司御膳'],q:'御膳所 桜華亭 仙巌園'},
 L('walk','園內步行'),
-{t:'13:45',e:'14:45',k:'spot',n:'庭園、御殿、尚古集成館、薩摩切子展示室',d:'幕末工廠改成的博物館，介紹日本近代化',st:'約 1 小時',h:'套票內含',i:'尚古集成館用幕末工廠建築改成，介紹島津家推動的日本近代化。旁邊的薩摩切子工場與展示室可買玻璃杯。',buy:['薩摩切子玻璃杯：鹿兒島最高檔的伴手禮'],q:'尚古集成館',pk:'仙巌園 駐車場'},
+{t:'13:45',e:'14:45',k:'spot',n:'庭園、御殿、尚古集成館、薩摩切子展示室',d:'幕末工廠改成的博物館，介紹日本近代化',st:'約 1 小時',h:'套票內含',i:'尚古集成館用幕末工廠建築改成，介紹島津家推動的日本近代化。旁邊的薩摩切子工場與展示室可買玻璃杯。',buy:['薩摩切子玻璃杯：鹿兒島最高檔的伴手禮'],q:'尚古集成館'},
 L('car','開往城山・約 15 分'),
 {t:'15:00',e:'15:30',k:'spot',n:'城山展望台',d:'一次俯瞰市區、錦江灣和櫻島',st:'30 分',h:'全天開放',i:'鹿兒島市區最經典的觀景點。停車場小，兩台車可能需要輪流等。',pic:['全景鹿兒島市區＋櫻島'],q:'城山展望台 鹿児島',pk:'城山展望台 駐車場'},
 L('car','開往飯店・約 15 分'),
 {t:'15:30',e:'16:15',k:'stay',n:'fav KAGOSHIMA CHUO Check in',d:'飯店只有 2 個平面車位，先到先停',st:'約 45 分',h:'Check in 15:00 起',i:'停滿就停附近收費停車場。放好行李後步行去天文館。',q:'fav KAGOSHIMA CHUO',pk:'鹿児島市加治屋町 駐車場'},
 L('walk','步行或搭市電到天文館'),
-{t:'16:15',e:'17:30',k:'shop',n:'天文館商店街',d:'鹿兒島最大的鬧區商店街',st:'約 1 小時 15 分',h:'各店不同',i:'餐廳、藥妝和白熊冰店都集中在這裡。飯後甜點可去「天文館むじゃき」吃白熊（煉乳剉冰加水果，從上往下看像一隻熊）。',buy:['薩摩炸物','山藥蒸糕「かるかん」','芋燒酎'],eat:['天文館むじゃき 白熊剉冰'],pic:['白熊剉冰正面——水果配置像熊臉'],q:'天文館むじゃき 白熊',pk:'天文館 駐車場'},
+{t:'16:15',e:'17:30',k:'shop',n:'天文館商店街',d:'鹿兒島最大的鬧區商店街',st:'約 1 小時 15 分',h:'各店不同',i:'餐廳、藥妝和白熊冰店都集中在這裡。飯後甜點可去「天文館むじゃき」吃白熊（煉乳剉冰加水果，從上往下看像一隻熊）。',buy:['薩摩炸物','山藥蒸糕「かるかん」','芋燒酎'],eat:['天文館むじゃき 白熊剉冰'],pic:['白熊剉冰正面——水果配置像熊臉'],q:'天文館むじゃき 白熊'},
 L('walk','天文館內步行'),
-{t:'17:30',e:'19:00',k:'food',n:'天文館晚餐（3 選 1）',d:'11 人要坐一起選黒福多並先訂位',st:'約 1.5 小時',h:'見下方各店',i:'兩家拉麵店都不能訂位、座位少，去的話要排隊、分桌，也可以把拉麵留到晚餐後當宵夜。',opt:[['鹿児島県産黒豚料理 黒福多','¥3,000–3,500；有個室；17:30 起，週一公休','鹿児島県産黒豚料理 黒福多 鹿児島市千日町3-2'],['ラーメン小金太','約 ¥1,300（拉麵＋半份炒飯）；深夜才熱鬧','ラーメン小金太 鹿児島市樋之口町11-5'],['鹿児島ラーメン豚とろ 天文館本店','約 ¥1,000–1,500；吧台 7 席＋座敷 18 席','鹿児島ラーメン豚とろ 天文館本店']],eat:['黑豬涮涮鍋或黑豬豬排','豚とろラーメン'],q:'鹿児島県産黒豚料理 黒福多',pk:'天文館 駐車場'}
+{t:'17:30',e:'19:00',k:'food',n:'天文館晚餐（3 選 1）',d:'11 人要坐一起選黒福多並先訂位',st:'約 1.5 小時',h:'見下方各店',i:'兩家拉麵店都不能訂位、座位少，去的話要排隊、分桌，也可以把拉麵留到晚餐後當宵夜。',opt:[['鹿児島県産黒豚料理 黒福多','¥3,000–3,500；有個室；17:30 起，週一公休','鹿児島県産黒豚料理 黒福多 鹿児島市千日町3-2'],['ラーメン小金太','約 ¥1,300（拉麵＋半份炒飯）；深夜才熱鬧','ラーメン小金太 鹿児島市樋之口町11-5'],['鹿児島ラーメン豚とろ 天文館本店','約 ¥1,000–1,500；吧台 7 席＋座敷 18 席','鹿児島ラーメン豚とろ 天文館本店']],eat:['黑豬涮涮鍋或黑豬豬排','豚とろラーメン'],q:'鹿児島県産黒豚料理 黒福多'}
 ]},
 {dt:'2/11',w:'四',ill:'ferry',ttl:'櫻島一日遊',sum:'開車上渡輪到櫻島，順時鐘一圈：湯之平 → 有村 → 黑神埋沒鳥居 → 港口午餐 → 足湯，晚上在鹿兒島中央站吃黑豬。',hi:['櫻島渡輪','湯之平展望所','黑神埋沒鳥居','溶岩渚公園足湯'],star:3,hotel:'fav KAGOSHIMA CHUO',s:[
 {t:'09:00',e:'09:15',k:'trans',n:'飯店 → 鹿兒島港渡輪碼頭',d:'日本國定假日，建議早點出發',st:'15 分',h:'—',i:'不用事先預約，依「自動車」車道現場排隊。',q:'鹿児島港 桜島フェリー 乗り場',pk:'鹿児島港 桜島フェリー 乗り場'},
@@ -531,7 +531,7 @@ const stopHTML=(s,id)=>{const k=K[s.k];return `<div class="stop"><div class="tm"
 <div class="more"><div class="musts">${lab('l-eat','必吃',s.eat)}${lab('l-buy','必買',s.buy)}${lab('l-pic','必拍',s.pic)}</div>
 <div class="acts"><a class="btn" href="${g(s.q)}" target="_blank" rel="noopener">導航</a>${s.pk?`<a class="btn" href="${g(s.pk)}" target="_blank" rel="noopener">停車場</a>`:''}</div>
 <div class="info"><p><b>營業時間：</b>${s.h}</p><p>${s.i}</p>${s.opt?`<div class="opts">${s.opt.map(o=>`<a href="${g(o[2])}" target="_blank" rel="noopener"><b>${o[0]}</b><br>${o[1]}</a>`).join('')}</div>`:''}</div>
-<div class="note"><b>今日筆記</b><span class="muted">（只存在這支手機）</span><textarea data-n="${id}" placeholder="寫下今天的心情、好吃的、好笑的…"></textarea><div class="acts" style="margin:6px 0 0"><label class="btn" style="cursor:pointer">上傳照片<input type="file" accept="image/*" multiple data-p="${id}" hidden></label></div><div class="ph" data-ph="${id}"></div></div></div></div></div>`};
+</div></div></div>`};
 const legHTML=l=>`<div class="leg">${LEG[l.m]}<span>${l.x}</span></div>`;
 let cur=-1;
 const place=(i,anim)=>{const c=$('#chip'+i);if(!c)return;const x=c.offsetLeft+c.offsetWidth/2-24;
@@ -544,7 +544,8 @@ const pick=(i,anim)=>{const d=D[i];
  place(i,anim&&cur!==-1&&cur!==i);cur=i;st.set('sk27-day',i);
  let n=0;
  $('#dayview').innerHTML=`<div class="dsum"><div class="dart">${DIMG[i]?`<img src="${DIMG[i][0]}" alt="${DIMG[i][1]}" width="1163" height="748">`:icoGrid(i)}</div><div class="pills"><span class="pd">Day ${i+1}・週${d.w}</span><span class="pr">${RT[i]}</span></div><h3>${d.ttl}</h3><p class="hl"><svg width="18" height="18" viewBox="-1 -1 2 2" aria-hidden="true"><path d="M0 -1Q0 0 1 0Q0 0 0 1Q0 0 -1 0Q0 0 0 -1Z" fill="#d9b779"/></svg> 亮點：${d.hi.join('、')}</p><div class="sta">體力友善：<span aria-label="${d.star} 顆星">${'★'.repeat(d.star)}${'☆'.repeat(5-d.star)}</span> ${SL[d.star]}</div><p class="tn">今晚入住：${d.hotel}</p></div>
-<div class="tl">${d.s.map(s=>s.m?legHTML(s):stopHTML(s,'d'+(i+1)+'s'+(++n))).join('')}</div>`;
+<div class="tl">${d.s.map(s=>s.m?legHTML(s):stopHTML(s,'d'+(i+1)+'s'+(++n))).join('')}</div><div class="card daynote"><h3>今日筆記</h3><p class="muted" style="margin:0 0 8px">只存在這支手機的瀏覽器裡，別人看不到。</p><textarea data-dn="${i+1}" placeholder="寫下今天的心情、好吃的、好笑的…"></textarea></div>`;
+ if(anim){const top=document.querySelector('nav.top').offsetHeight+document.querySelector('.strip').offsetHeight;scrollTo({top:$('#dayview').getBoundingClientRect().top+scrollY-top-6,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
  loadNotes()};
 strip.addEventListener('click',e=>{const c=e.target.closest('.chip');if(c)pick(+c.dataset.i,true)});
 strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'&&cur<7)pick(cur+1,true);if(e.key==='ArrowLeft'&&cur>0)pick(cur-1,true)});
@@ -557,9 +558,9 @@ const mem={};
 const getP=id=>idb.then(d=>d?new Promise(r=>{const q=d.transaction('ph').objectStore('ph').get(id);q.onsuccess=()=>r(q.result||[]);q.onerror=()=>r([])}):(mem[id]||[]));
 const putP=(id,a)=>idb.then(d=>{if(!d){mem[id]=a;return}return new Promise(r=>{const t=d.transaction('ph','readwrite');t.objectStore('ph').put(a,id);t.oncomplete=r;t.onerror=r})});
 const showP=id=>getP(id).then(a=>{const el=document.querySelector(`[data-ph="${id}"]`);if(el)el.innerHTML=a.map((u,k)=>`<figure><img src="${u}" alt="旅記照片"><button type="button" data-del="${id}" data-k="${k}" aria-label="刪除照片">×</button></figure>`).join('')});
-const loadNotes=()=>{document.querySelectorAll('[data-n]').forEach(t=>{t.value=st.get('sk27-note-'+t.dataset.n,'')});document.querySelectorAll('[data-ph]').forEach(p=>showP(p.dataset.ph))};
+const loadNotes=()=>{document.querySelectorAll('[data-dn]').forEach(t=>{const k='sk27-note-day'+t.dataset.dn;let v=st.get(k,null);if(v===null){const a=[];for(let n=1;n<20;n++){const x=st.get('sk27-note-d'+t.dataset.dn+'s'+n,'');if(x)a.push(x)}v=a.join('\n')}t.value=v});document.querySelectorAll('[data-n]').forEach(t=>{t.value=st.get('sk27-note-'+t.dataset.n,'')});document.querySelectorAll('[data-ph]').forEach(p=>showP(p.dataset.ph))};
 const shrink=f=>new Promise(res=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const m=1000,s=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=im.width*s;c.height=im.height*s;c.getContext('2d').drawImage(im,0,0,c.width,c.height);res(c.toDataURL('image/jpeg',.75))};im.onerror=()=>res(null);im.src=r.result};r.onerror=()=>res(null);r.readAsDataURL(f)});
-$('#dayview').addEventListener('input',e=>{const t=e.target;if(t.dataset.n)st.set('sk27-note-'+t.dataset.n,t.value)});
+$('#dayview').addEventListener('input',e=>{const t=e.target;if(t.dataset.dn)st.set('sk27-note-day'+t.dataset.dn,t.value);if(t.dataset.n)st.set('sk27-note-'+t.dataset.n,t.value)});
 $('#dayview').addEventListener('change',async e=>{const t=e.target;if(!t.dataset.p)return;const id=t.dataset.p;const a=await getP(id);for(const f of t.files){const u=await shrink(f);if(u)a.push(u)}await putP(id,a);showP(id);t.value=''});
 $('#dayview').addEventListener('click',async e=>{const b=e.target.closest('[data-del]');if(!b)return;const id=b.dataset.del;const a=await getP(id);a.splice(+b.dataset.k,1);await putP(id,a);showP(id)});
 
@@ -648,5 +649,6 @@ b,strong{font-weight:700}
 .leg{padding-left:0}
 </style>
 <style>.pills{flex-direction:column;align-items:center}</style>
+<style>.daynote{margin-top:18px;background:#fbf6ee}.daynote textarea{width:100%;min-height:140px;border:1.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:16px/1.6 inherit;padding:10px;resize:vertical}</style>
 </body>
 </html>
